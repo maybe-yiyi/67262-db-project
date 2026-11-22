@@ -21,6 +21,7 @@ SELECT t.cost, s.seat_number, s.row_number, s.section
        JOIN Seat as s on t.seat_id = s.seat_id
  WHERE e.name = %s AND
        t.availability = 'available'
+ ORDER BY t.cost
 '''
 
     cmd = cur.mogrify(query, (event_name,))
