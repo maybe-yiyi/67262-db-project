@@ -1,5 +1,5 @@
 -- Created by Redgate Data Modeler (https://datamodeler.redgate-platform.com)
--- Last modification date: 2026-12-03 01:48:48.87
+-- Last modification date: 2026-12-03 03:59:29.487
 
 -- tables
 -- Table: Artist
@@ -19,7 +19,6 @@ CREATE TABLE Attraction (
 -- Table: Concert
 CREATE TABLE Concert (
     event_id int  NOT NULL,
-    genre text  NOT NULL,
     CONSTRAINT Concert_pk PRIMARY KEY (event_id)
 );
 
@@ -37,7 +36,6 @@ CREATE TABLE Event (
 CREATE TABLE FavoriteArtist (
     user_id int  NOT NULL,
     artist_name text  NOT NULL,
-    Artist_artist_name text  NOT NULL,
     CONSTRAINT FavoriteArtist_pk PRIMARY KEY (user_id,artist_name)
 );
 
@@ -55,11 +53,11 @@ CREATE TABLE FavoriteVenue (
     CONSTRAINT FavoriteVenue_pk PRIMARY KEY (user_id,venue_id)
 );
 
--- Table: PlayingArtist
-CREATE TABLE PlayingArtist (
+-- Table: PerformanceArtist
+CREATE TABLE PerformanceArtist (
     event_id int  NOT NULL,
     artist_name text  NOT NULL,
-    CONSTRAINT PlayingArtist_pk PRIMARY KEY (event_id,artist_name)
+    CONSTRAINT PerformanceArtist_pk PRIMARY KEY (event_id,artist_name)
 );
 
 -- Table: PlayingTeam
@@ -115,11 +113,10 @@ CREATE TABLE Ticket (
     seat_id int  NOT NULL,
     seat_type text  NOT NULL,
     cost money  NOT NULL,
-    qr_code bytea  NOT NULL,
+    qr_code text  NOT NULL,
     availability Availability_Type  NOT NULL,
     sale_type Sale_Type  NOT NULL,
     scanned boolean  NOT NULL,
-    User_user_id int  NOT NULL,
     CONSTRAINT Ticket_pk PRIMARY KEY (event_id,seat_id)
 );
 
@@ -128,6 +125,7 @@ CREATE TABLE TicketTransaction (
     transaction_id int  NOT NULL,
     event_id int  NOT NULL,
     seat_id int  NOT NULL,
+    transaction_type Sale_Type  NOT NULL,
     CONSTRAINT TicketTransaction_pk PRIMARY KEY (transaction_id,event_id,seat_id)
 );
 
@@ -159,8 +157,8 @@ CREATE TABLE Venue (
 );
 
 -- foreign keys
--- Reference: Artist_PlayingArtist (table: PlayingArtist)
-ALTER TABLE PlayingArtist ADD CONSTRAINT Artist_PlayingArtist
+-- Reference: Artist_PlayingArtist (table: PerformanceArtist)
+ALTER TABLE PerformanceArtist ADD CONSTRAINT Artist_PlayingArtist
     FOREIGN KEY (artist_name)
     REFERENCES Artist (artist_name)  
     NOT DEFERRABLE 
@@ -247,8 +245,8 @@ ALTER TABLE FavoriteVenue ADD CONSTRAINT FavoriteVenue_Venue
     INITIALLY IMMEDIATE
 ;
 
--- Reference: PlayingArtist_Concert (table: PlayingArtist)
-ALTER TABLE PlayingArtist ADD CONSTRAINT PlayingArtist_Concert
+-- Reference: PlayingArtist_Concert (table: PerformanceArtist)
+ALTER TABLE PerformanceArtist ADD CONSTRAINT PlayingArtist_Concert
     FOREIGN KEY (event_id)
     REFERENCES Concert (event_id)  
     NOT DEFERRABLE 
@@ -305,8 +303,8 @@ ALTER TABLE Seat ADD CONSTRAINT Seat_Venue
 
 -- Reference: TicketTransaction_Ticket (table: TicketTransaction)
 ALTER TABLE TicketTransaction ADD CONSTRAINT TicketTransaction_Ticket
-    FOREIGN KEY (seat_id, event_id)
-    REFERENCES Ticket (seat_id, event_id)  
+    FOREIGN KEY (event_id, seat_id)
+    REFERENCES Ticket (event_id, seat_id)  
     NOT DEFERRABLE 
     INITIALLY IMMEDIATE
 ;
@@ -331,14 +329,6 @@ ALTER TABLE Ticket ADD CONSTRAINT Ticket_Event
 ALTER TABLE Ticket ADD CONSTRAINT Ticket_Seat
     FOREIGN KEY (seat_id)
     REFERENCES Seat (seat_id)  
-    NOT DEFERRABLE 
-    INITIALLY IMMEDIATE
-;
-
--- Reference: Ticket_User (table: Ticket)
-ALTER TABLE Ticket ADD CONSTRAINT Ticket_User
-    FOREIGN KEY (User_user_id)
-    REFERENCES "User" (user_id)  
     NOT DEFERRABLE 
     INITIALLY IMMEDIATE
 ;
