@@ -5,6 +5,7 @@ DROP database if EXISTS ticketmaster;
 CREATE database ticketmaster;
 \c ticketmaster
 
+CREATE TYPE Sale_Type AS ENUM('regular', 'resale', 'presale');
 CREATE TYPE Availability_Type AS ENUM('available', 'reserved', 'unavailable');
 
 \i ticketmaster_create.sql
