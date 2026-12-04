@@ -1,5 +1,6 @@
 \c ticketmaster
 
+SELECT * FROM "User";
 SELECT * FROM Transaction;
 SELECT * FROM Ticket;
 SELECT * FROM TicketTransaction;
