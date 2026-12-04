@@ -1,0 +1,196 @@
+event_id,seat_id,seat_type,cost,qr_code,availability,sale_type,scanned
+1,20,premium,304.2,k9BAXN?b,reserved,regular,False
+1,21,premium,304.2,D`UFNEIX,available,regular,False
+1,22,premium,304.2,4zLUDDZu,available,regular,False
+1,23,premium,304.2,EBSUOAZA,reserved,regular,False
+1,24,premium,304.2,3bQLCGi:,reserved,regular,False
+1,25,premium,304.2,ivQAXA^0,reserved,regular,False
+1,26,premium,304.2,1fDOVRHG,available,regular,False
+1,27,premium,304.2,fMQHRMTH,available,regular,False
+1,28,premium,304.2,y5LDJFAD,available,regular,False
+1,29,premium,304.2,m>QYCL4p,available,regular,False
+1,30,premium,304.2,c@GLOZ<u,available,regular,False
+1,31,premium,304.2,JSODRKRE,available,regular,False
+1,32,premium,304.2,c_DQVMnf,reserved,regular,False
+1,33,premium,304.2,yzHGUXNc,available,regular,False
+1,34,premium,304.2,ieZFPOLn,reserved,regular,False
+1,35,premium,304.2,pITZAT0U,reserved,regular,False
+1,36,premium,304.2,L7YOLUX_,available,regular,False
+1,37,premium,304.2,d<VGWX53,available,regular,False
+1,38,VIP,554.58,^:UCXIb9,reserved,presale,False
+1,39,VIP,554.58,]eNDTRNl,reserved,presale,False
+1,40,VIP,554.58,NmHILO0y,available,presale,False
+1,41,VIP,554.58,pcFVZPJz,available,presale,False
+1,42,VIP,554.58,ecZWSUG?,available,presale,False
+1,43,general,167.31,m[KPIC>i,available,regular,False
+1,44,general,167.31,H^HMJKBA,available,regular,False
+1,45,general,167.31,kZOPXVy^,available,regular,False
+1,46,general,167.31,tQHXXPsf,available,regular,False
+1,47,general,167.31,I@OKKH^5,available,regular,False
+1,48,general,167.31,Q8XOOBbS,available,regular,False
+1,49,general,167.31,^`TCXDAF,available,regular,False
+1,50,general,167.31,kqTDWQQc,available,regular,False
+1,51,general,167.31,tFGYJK[_,available,regular,False
+1,52,general,167.31,MIUNQVh<,available,regular,False
+1,53,general,167.31,s_HGYM0e,available,regular,False
+1,54,general,167.31,u[WWRZux,available,regular,False
+1,55,general,167.31,M0VGDM>B,reserved,regular,False
+1,56,general,167.31,z3HQGHAn,available,regular,False
+1,57,general,167.31,kgRYDE`o,reserved,regular,False
+1,58,general,167.31,;vGSNLHA,reserved,regular,False
+1,59,general,167.31,P[EDEQA1,reserved,regular,False
+2,1,FLOOR,49.47,M6LODHMf,available,regular,False
+2,2,FLOOR,49.47,5qMPEQt8,available,regular,False
+2,3,FLOOR,49.47,PIQDXHlS,available,regular,False
+2,4,FLOOR,49.47,r:FPZJl7,reserved,regular,False
+2,5,FLOOR,49.47,jpJXSMP4,available,regular,False
+2,6,FLOOR,49.47,tZWOINca,available,regular,False
+2,7,FLOOR,49.47,0gRRYH:I,available,regular,False
+2,8,FLOOR,51.54,o6UTET38,available,regular,False
+2,9,FLOOR,51.54,w8JHHIwr,available,regular,False
+2,10,FLOOR,51.54,pkIBWLRO,reserved,regular,False
+2,11,FLOOR,51.54,i6ZAIJpl,available,regular,False
+2,12,FLOOR,51.54,SAPXPK\q,available,regular,False
+2,13,FLOOR,51.54,kmYTKI?2,available,regular,False
+2,14,BLEACHER,38.32,IEPUVQ^F,available,regular,False
+2,15,BLEACHER,38.32,`kKVRYux,available,regular,False
+2,16,BLEACHER,38.32,5QQVKEtp,available,regular,False
+2,17,BLEACHER,38.32,b]AJIT\H,reserved,regular,False
+2,18,BLEACHER,38.32,ufDNCY1G,available,regular,False
+2,19,BLEACHER,38.32,MeXLOPxI,available,regular,False
+3,1,GA,48.44,2pGEPR4c,available,regular,False
+3,2,GA,48.44,EgODHUIB,available,regular,False
+3,3,GA,48.44,qQQYSNv_,available,regular,False
+3,4,GA,48.44,L^CNICji,reserved,regular,False
+3,5,GA,48.44,IZMFQVo8,reserved,regular,False
+3,6,GA,48.44,?FKPUZ0C,available,regular,False
+3,7,GA,48.44,]?NSWJiV,reserved,regular,False
+3,8,GA,53.61,OAVTAIEM,available,regular,False
+3,9,GA,53.61,vFFLQW62,available,regular,False
+3,10,GA,53.61,]RWXMWYr,available,regular,False
+3,11,GA,53.61,@xVNZEPK,reserved,regular,False
+3,12,GA,53.61,`BTZKH7?,available,regular,False
+3,13,GA,53.61,U`SVOE^w,available,regular,False
+3,14,PLATINUM,104.4,>1TRDDJP,available,regular,False
+3,15,PLATINUM,104.4,=ZBIOD1^,available,regular,False
+3,16,PLATINUM,104.4,\HIRZS=X,available,regular,False
+3,17,PLATINUM,104.4,>RAHNAJY,available,regular,False
+3,18,PLATINUM,104.4,i]QOWW0`,available,regular,False
+3,19,PLATINUM,104.4,C^OZROl8,available,regular,False
+4,60,GA Tier 1,45.4,H:KRWFD3,available,regular,False
+4,61,GA Tier 1,45.4,prGTGF:x,available,regular,False
+4,62,GA Tier 1,45.4,GiSVSZmJ,available,regular,False
+4,63,GA Tier 1,45.4,:;WWQWeQ,available,regular,False
+4,64,GA Tier 1,45.4,w5ZFZWSt,available,regular,False
+4,65,GA Tier 1,45.4,<>ZDPW_L,available,regular,False
+4,66,GA Tier 1,45.4,lzQHZOI_,available,regular,False
+4,67,GA Tier 1,45.4,e2ZTLFbS,reserved,regular,False
+4,68,GA Tier 1,45.4,WRCYEH69,available,regular,False
+4,69,GA Tier 1,45.4,cXGWAEWV,available,regular,False
+4,70,GA Tier 1,45.4,>?WPZG8p,available,regular,False
+4,71,UPPER BALCONY,45.4,U;TBBFYQ,available,regular,False
+4,72,UPPER BALCONY,45.4,C@HEETuw,available,regular,False
+4,73,UPPER BALCONY,45.4,LUPTMKFo,available,regular,False
+4,74,UPPER BALCONY,45.4,jeJSKL9G,available,regular,False
+4,75,UPPER BALCONY,45.4,A9KZEOk4,reserved,regular,False
+4,76,UPPER BALCONY,45.4,<VZIYVib,available,regular,False
+4,77,UPPER BALCONY,45.4,_PURBZNk,available,regular,False
+4,78,UPPER BALCONY,45.4,AMSUXTX8,available,regular,False
+4,79,UPPER BALCONY,45.4,4?ELITk5,available,regular,False
+4,80,UPPER BALCONY,45.4,t_KJTIP8,available,regular,False
+4,81,UPPER BALCONY,45.4,cEBUPG_Y,available,regular,False
+4,82,UPPER BALCONY,45.4,vGRXYJOP,reserved,regular,False
+4,83,UPPER BALCONY,45.4,YYXJPC^M,reserved,regular,False
+4,84,UPPER BALCONY,45.4,nfNIIWE],available,regular,False
+4,85,UPPER BALCONY,45.4,7lNZPQwn,available,regular,False
+4,86,LOWER BALCONY,45.4,tvABWA7;,available,regular,False
+4,87,LOWER BALCONY,45.4,kIBNFH4_,available,regular,False
+4,88,LOWER BALCONY,45.4,N8TCAUct,available,regular,False
+4,89,LOWER BALCONY,45.4,NmVPYQd],available,regular,False
+4,90,LOWER BALCONY,45.4,hhRWSFg:,available,regular,False
+4,91,LOWER BALCONY,45.4,5VIIWTuj,reserved,regular,False
+4,92,LOWER BALCONY,45.4,`rZVSPIF,reserved,regular,False
+4,93,LOWER BALCONY,45.4,QlNXSNj_,available,regular,False
+4,94,LOWER BALCONY,45.4,=PBDEXN>,available,regular,False
+4,95,LOWER BALCONY,45.4,hqXZQXZH,available,regular,False
+4,96,LOWER BALCONY,45.4,CMZDDFZi,available,regular,False
+4,97,LOWER BALCONY,45.4,I>MROTnJ,available,regular,False
+4,98,LOWER BALCONY,45.4,kwDQVUh3,available,regular,False
+4,99,LOWER BALCONY,45.4,L>KKLE4_,available,regular,False
+5,100,LOWER BALCONY,45.4,ruOQKZQ?,available,regular,False
+5,60,GENERAL ADMISSION,49.9,BkXUMY0h,available,regular,False
+5,61,GENERAL ADMISSION,49.9,d\UKSP:v,available,regular,False
+5,62,GENERAL ADMISSION,49.9,6HUJAC;P,available,regular,False
+5,63,GENERAL ADMISSION,49.9,]eQEZFRu,available,regular,False
+5,64,GENERAL ADMISSION,49.9,8qHCIJVI,reserved,regular,False
+5,65,GENERAL ADMISSION,49.9,fXAHDM3=,available,regular,False
+5,66,GENERAL ADMISSION,49.9,ScHASM;T,reserved,regular,False
+5,67,GENERAL ADMISSION,49.9,S8PWMVA@,available,regular,False
+5,68,GENERAL ADMISSION,49.9,SkGSFLBE,available,regular,False
+5,69,GENERAL ADMISSION,49.9,0oDVWRXF,available,regular,False
+5,70,GENERAL ADMISSION,49.9,mqNCKEiv,available,regular,False
+5,71,UPPER BALCONY,64.0,jEVMIYO@,available,regular,False
+5,72,UPPER BALCONY,64.0,euWDCIy>,available,regular,False
+5,73,UPPER BALCONY,64.0,UuBGPDOx,available,regular,False
+5,74,UPPER BALCONY,64.0,qcFUMVQD,available,regular,False
+5,75,UPPER BALCONY,64.0,D@LPSPSF,available,regular,False
+5,76,UPPER BALCONY,64.0,vyYHVT]Q,available,regular,False
+5,77,UPPER BALCONY,64.0,7@KPHPo[,available,regular,False
+5,78,UPPER BALCONY,64.0,XnOETRuh,available,regular,False
+5,79,UPPER BALCONY,64.0,CGLJGNja,reserved,regular,False
+5,80,UPPER BALCONY,64.0,YTCSZVJx,available,regular,False
+5,81,UPPER BALCONY,64.0,ftVAVF`8,available,regular,False
+5,82,UPPER BALCONY,64.0,HXFQADkS,available,regular,False
+5,83,UPPER BALCONY,64.0,KjASSC<q,available,regular,False
+5,84,UPPER BALCONY,64.0,17CLCNtT,available,regular,False
+5,85,UPPER BALCONY,64.0,GVSUBRXi,available,regular,False
+5,86,LOWER BALCONY,64.0,xuYEHG^h,available,regular,False
+5,87,LOWER BALCONY,64.0,A[BIAWrQ,reserved,regular,False
+5,88,LOWER BALCONY,64.0,<xXRDSCV,available,regular,False
+5,89,LOWER BALCONY,64.0,gETVWTh5,available,regular,False
+5,90,LOWER BALCONY,64.0,pVVALWdz,available,regular,False
+5,91,LOWER BALCONY,64.0,pGHDQTbF,available,regular,False
+5,92,LOWER BALCONY,64.0,_OGKOClG,available,regular,False
+5,93,LOWER BALCONY,64.0,iMQYQXdG,available,regular,False
+5,94,LOWER BALCONY,64.0,gDTOJC\O,available,regular,False
+5,95,LOWER BALCONY,64.0,Y\HLMD7d,available,regular,False
+5,96,LOWER BALCONY,64.0,obVXEZy<,available,regular,False
+5,97,LOWER BALCONY,64.0,TSLCXZYC,available,regular,False
+5,98,LOWER BALCONY,64.0,jYLGGEFo,available,regular,False
+5,99,LOWER BALCONY,64.0,bnHLJNUH,available,regular,False
+5,100,LOWER BALCONY,64.0,_1BPJRXj,available,regular,False
+6,20,premium,149.9,^_WJGF<Q,available,regular,False
+6,21,premium,149.9,YeFZKY>`,available,regular,False
+6,22,premium,149.9,=RJZPZNr,reserved,regular,False
+6,23,premium,149.9,>zFDOBPb,available,regular,False
+6,24,premium,149.9,Y=JYFZ5W,available,regular,False
+6,25,premium,149.9,`9WEIBNg,available,regular,False
+6,26,premium,149.9,avIDKVfT,available,regular,False
+6,27,premium,149.9,_gHSUV^P,available,regular,False
+6,28,premium,149.9,M]REPBPH,reserved,regular,False
+6,29,premium,149.9,s9GYXAQh,available,regular,False
+6,30,premium,149.9,KTQWLEZX,available,regular,False
+6,31,premium,149.9,9pEBVENv,available,regular,False
+6,32,premium,149.9,9uZANA?],available,regular,False
+6,33,premium,149.9,sNASBKRE,available,regular,False
+6,34,premium,149.9,7DFESFgn,available,regular,False
+6,35,premium,149.9,]WUGHC`v,available,regular,False
+6,36,premium,149.9,i]JBKZF1,available,regular,False
+6,37,premium,149.9,KOZNBAp\,available,regular,False
+6,43,general,79.75,SSTGVKKC,reserved,regular,False
+6,44,general,79.75,DqIUQNxh,available,regular,False
+6,45,general,79.75,N0RJIV_H,available,regular,False
+6,46,general,79.75,o@ADHA32,reserved,regular,False
+6,47,general,79.75,f:CYLH6A,available,regular,False
+6,48,general,79.75,_4FCPCQ6,available,regular,False
+6,49,general,79.75,7uKOETM6,available,regular,False
+6,50,general,79.75,<1GMJM1m,available,regular,False
+6,51,general,79.75,7@IYTOw:,available,regular,False
+6,52,general,79.75,d_KZPJbR,available,regular,False
+6,53,general,79.75,?IQIIWj\,available,regular,False
+6,54,general,79.75,V4YIUGQZ,available,regular,False
+6,55,general,79.75,k\WXNJ;H,available,regular,False
+6,56,general,79.75,IiCSBV;Q,available,regular,False
+6,57,general,79.75,HgLVZGnr,available,regular,False
+6,58,general,79.75,L`IBHP^r,available,regular,False
+6,59,general,79.75,?BOPJMIN,available,regular,False
