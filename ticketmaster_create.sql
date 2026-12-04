@@ -1,5 +1,5 @@
 -- Created by Redgate Data Modeler (https://datamodeler.redgate-platform.com)
--- Last modification date: 2026-12-04 19:56:07.182
+-- Last modification date: 2026-12-04 20:45:02.291
 
 -- tables
 -- Table: Artist
@@ -89,7 +89,7 @@ CREATE TABLE Seat (
     seat_id int  NOT NULL,
     venue_id int  NOT NULL,
     seat_number int  NULL,
-    row_number int  NULL,
+    row_number char(1)  NULL,
     section text  NOT NULL,
     CONSTRAINT Seat_pk PRIMARY KEY (seat_id)
 );
