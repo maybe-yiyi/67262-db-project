@@ -10,7 +10,7 @@ CREATE TYPE Availability_Type AS ENUM('available', 'reserved', 'unavailable');
 
 \i ticketmaster_create.sql
 
-\copy User(user_id, email, name) FROM 'data/User.csv' csv header;
+\copy "User"(user_id, email, name) FROM 'data/User.csv' csv header;
 \copy Venue(venue_id, name, location, max_capacity) FROM 'data/Venue.csv' csv header;
 \copy Artist(artist_name, genre) FROM 'data/Artist.csv' csv header;
 \copy SportsTeam(team_name, sport) FROM 'data/SportsTeam.csv' csv header;
