@@ -1,5 +1,5 @@
 -- Created by Redgate Data Modeler (https://datamodeler.redgate-platform.com)
--- Last modification date: 2026-12-03 03:59:29.487
+-- Last modification date: 2026-12-04 19:56:07.182
 
 -- tables
 -- Table: Artist
@@ -53,11 +53,11 @@ CREATE TABLE FavoriteVenue (
     CONSTRAINT FavoriteVenue_pk PRIMARY KEY (user_id,venue_id)
 );
 
--- Table: PerformanceArtist
-CREATE TABLE PerformanceArtist (
+-- Table: PerformingArtist
+CREATE TABLE PerformingArtist (
     event_id int  NOT NULL,
     artist_name text  NOT NULL,
-    CONSTRAINT PerformanceArtist_pk PRIMARY KEY (event_id,artist_name)
+    CONSTRAINT PerformingArtist_pk PRIMARY KEY (event_id,artist_name)
 );
 
 -- Table: PlayingTeam
@@ -157,8 +157,8 @@ CREATE TABLE Venue (
 );
 
 -- foreign keys
--- Reference: Artist_PlayingArtist (table: PerformanceArtist)
-ALTER TABLE PerformanceArtist ADD CONSTRAINT Artist_PlayingArtist
+-- Reference: Artist_PlayingArtist (table: PerformingArtist)
+ALTER TABLE PerformingArtist ADD CONSTRAINT Artist_PlayingArtist
     FOREIGN KEY (artist_name)
     REFERENCES Artist (artist_name)  
     NOT DEFERRABLE 
@@ -245,8 +245,8 @@ ALTER TABLE FavoriteVenue ADD CONSTRAINT FavoriteVenue_Venue
     INITIALLY IMMEDIATE
 ;
 
--- Reference: PlayingArtist_Concert (table: PerformanceArtist)
-ALTER TABLE PerformanceArtist ADD CONSTRAINT PlayingArtist_Concert
+-- Reference: PlayingArtist_Concert (table: PerformingArtist)
+ALTER TABLE PerformingArtist ADD CONSTRAINT PlayingArtist_Concert
     FOREIGN KEY (event_id)
     REFERENCES Concert (event_id)  
     NOT DEFERRABLE 
