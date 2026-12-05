@@ -1,12 +1,12 @@
-user_id,artist_name,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15,Unnamed: 16,Unnamed: 17,Unnamed: 18,Unnamed: 19,Unnamed: 20,user_id.1,artist_name.1
-2,Alan Walker,,,,,,,,,,,,,,,,,,,,,
-3,Nickelback,,,,,,,,,,,,,,,,,,,,,
-4,Alan Walker,,,,,,,,,,,,,,,,,,,,,
-4,Montell Fish,,,,,,,,,,,,,,,,,,,,,
-4,Nothing But Thieves,,,,,,,,,,,,,,,,,,,,,
-5,Nickelback,,,,,,,,,,,,,,,,,,,,,
-5,Nothing But Thieves,,,,,,,,,,,,,,,,,,,,,
-7,Montell Fish,,,,,,,,,,,,,,,,,,,,,
-7,Nickelback,,,,,,,,,,,,,,,,,,,,,
-8,Alan Walker,,,,,,,,,,,,,,,,,,,,,
-15,Nothing But Thieves,,,,,,,,,,,,,,,,,,,,,
+user_id,artist_name
+2,Alan Walker
+3,Nickelback
+4,Alan Walker
+4,Montell Fish
+4,Nothing But Thieves
+5,Nickelback
+5,Nothing But Thieves
+7,Montell Fish
+7,Nickelback
+8,Alan Walker
+15,Nothing But Thieves

@@ -117,7 +117,7 @@ event_id,seat_id,seat_type,cost,qr_code,availability,sale_type,scanned
 4,97,LOWER BALCONY,45.4,I>MROTnJ,available,regular,False
 4,98,LOWER BALCONY,45.4,kwDQVUh3,available,regular,False
 4,99,LOWER BALCONY,45.4,L>KKLE4_,available,regular,False
-5,100,LOWER BALCONY,45.4,ruOQKZQ?,available,regular,False
+4,100,LOWER BALCONY,45.4,ruOQKZQ?,available,regular,False
 5,60,GENERAL ADMISSION,49.9,BkXUMY0h,available,regular,False
 5,61,GENERAL ADMISSION,49.9,d\UKSP:v,available,regular,False
 5,62,GENERAL ADMISSION,49.9,6HUJAC;P,available,regular,False
