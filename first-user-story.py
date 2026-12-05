@@ -12,10 +12,10 @@ So that: I can find appealing tickets within my budget
 print(us)
 
 def list_tickets(event_name):
-    cols = 't.cost s.seat_number s.row_number s.section'
+    cols = 's.seat_id, t.cost s.seat_number s.row_number s.section'
 
    query = f'''
-   SELECT t.cost, s.seat_number, s.row_number, s.section
+   SELECT s.seat_id, t.cost, s.seat_number, s.row_number, s.section
      FROM Event as e
           JOIN Ticket as t on e.event_id = t.event_id
           JOIN Seat as s on t.seat_id = s.seat_id
