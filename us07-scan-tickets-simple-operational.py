@@ -38,7 +38,15 @@ UPDATE Ticket
     print_cmd(cmd)
     cur.execute(cmd)
 
-    rows = [(code, True) for code, scanned in rows]
+    query = '''
+SELECT qr_code, scanned
+  FROM Ticket
+ WHERE qr_code = %s;
+    '''
+    cmd = cur.mogrify(query, (ticket_code,))
+    print_cmd(cmd)
+    cur.execute(cmd)
+    rows = cur.fetchall()
     pp(rows)
     show_table(rows, cols)
 

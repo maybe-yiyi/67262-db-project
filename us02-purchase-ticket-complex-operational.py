@@ -96,6 +96,26 @@ def purchase_ticket(p_user_id, p_event_id, p_seat_id, p_payment_method):
     pp(rows)
     show_table(rows, cols)
 
+    # Show the ticket-to-transaction link created by the purchase.
+    cur.execute("""
+        SELECT transaction_id, event_id, seat_id, transaction_type
+        FROM TicketTransaction
+        WHERE transaction_id = %s
+    """, (transaction_id,))
+    print("TicketTransaction after purchase:")
+    show_table(cur.fetchall(), "transaction_id event_id seat_id transaction_type")
+
+    # Read the stored ticket state after reserving it.
+    cur.execute("""
+        SELECT event_id, seat_id, seat_type, cost, qr_code,
+               availability, sale_type, scanned
+        FROM Ticket
+        WHERE event_id = %s AND seat_id = %s
+    """, (p_event_id, p_seat_id))
+    print("Ticket after purchase:")
+    show_table(cur.fetchall(),
+               "event_id seat_id seat_type cost qr_code availability sale_type scanned")
+
 user_id = input("Enter your user ID (number 1-15): ")
 event_id = input("Enter the event ID (number from 1-6): ")
 p_seat_id = input("Enter the seat id from user story 1: ")
