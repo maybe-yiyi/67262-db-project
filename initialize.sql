@@ -29,3 +29,6 @@ CREATE TYPE Availability_Type AS ENUM('available', 'reserved', 'unavailable');
 \copy FavoriteSportsTeam(user_id, team_name) FROM 'data/FavoritedSportsTeam.csv' csv header;
 \copy SavedEvent(user_id, event_id) FROM 'data/SavedEvent.csv' csv header;
 \copy PriceHistory(event_id, seat_id, date, price, transaction_type) FROM 'data/PriceHistory.csv' csv header;
+
+-- Install after importing existing events and tickets to avoid duplicate tickets.
+\i us09-generate-tickets.sql
