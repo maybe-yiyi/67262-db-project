@@ -65,10 +65,5 @@ SELECT event_id, seat_id, seat_type, cost, qr_code, availability, sale_type, sca
     show_table(rows, 'event_id seat_id seat_type cost qr_code availability sale_type scanned')
 
 
-event_id = input("Enter the new event ID: ")
-name = input("Enter the event name: ")
-event_date = input("Enter the event date and time (YYYY-MM-DD HH:MM): ")
-presale_code = input("Enter the presale code: ")
-venue_id = input("Enter the venue ID: ")
-ticket_cost = Decimal(input("Enter the starting ticket cost: "))
-add_event(event_id, name, event_date, presale_code, venue_id, ticket_cost)
+add_event(7, "Sample Concert", "2027-03-15 19:00", "SAMPLE2027",
+          1, Decimal("75.00"))

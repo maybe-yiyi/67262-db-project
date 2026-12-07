@@ -61,5 +61,4 @@ SELECT seat_id, transaction_type, observations, first_recorded, last_recorded,
                      'first_price latest_price lowest_price price_change percent_change trend')
 
 
-event_id = int(input("Enter the event ID to check: "))
-check_price_history(event_id)
+check_price_history(1)

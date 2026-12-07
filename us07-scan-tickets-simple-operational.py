@@ -50,5 +50,4 @@ SELECT qr_code, scanned
     pp(rows)
     show_table(rows, cols)
 
-qr_code = input("Enter the QR code: ")
-scan_ticket(qr_code)
+scan_ticket("D`UFNEIX")

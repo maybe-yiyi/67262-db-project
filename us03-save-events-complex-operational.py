@@ -35,7 +35,4 @@ def save_event(p_user_id, p_event_id):
     pp(rows)
     show_table(rows, cols)
 
-user_id = input("Enter your user ID (number 1-15): ")
-event_id = input("Enter the event ID you want to save (number from 1-6): ")
-
-save_event(user_id, event_id)
+save_event(1, 1)

@@ -116,9 +116,4 @@ def purchase_ticket(p_user_id, p_event_id, p_seat_id, p_payment_method):
     show_table(cur.fetchall(),
                "event_id seat_id seat_type cost qr_code availability sale_type scanned")
 
-user_id = input("Enter your user ID (number 1-15): ")
-event_id = input("Enter the event ID (number from 1-6): ")
-p_seat_id = input("Enter the seat id from user story 1: ")
-p_payment_method = input("Enter the payment method (any text): ")
-
-purchase_ticket(user_id, event_id, p_seat_id, p_payment_method)
+purchase_ticket(1, 1, 21, "Credit Card")

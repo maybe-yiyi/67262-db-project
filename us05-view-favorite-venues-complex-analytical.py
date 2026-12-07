@@ -33,6 +33,4 @@ def view_favorite_venues(number_of_venues):
     pp(rows)
     show_table(rows, cols)
 
-number_of_venues = int(input("Enter the number of top favorited venues you want to view: "))
-
-view_favorite_venues(number_of_venues)
+view_favorite_venues(3)

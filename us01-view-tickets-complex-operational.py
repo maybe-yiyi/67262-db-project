@@ -31,5 +31,4 @@ SELECT s.seat_id, t.cost, s.seat_number, s.row_number, s.section
     pp(rows)
     show_table(rows, cols)
 
-event_name = input("Enter the event name: ")
-list_tickets(event_name)
+list_tickets("Nickelback")

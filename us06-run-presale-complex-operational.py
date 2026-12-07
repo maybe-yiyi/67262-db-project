@@ -61,7 +61,4 @@ SELECT event_id, seat_id, cost, availability, sale_type
     show_table(rows, 'event_id seat_id cost availability sale_type')
 
 
-event_id = input("Enter the event ID: ")
-section = input("Enter the seating section: ")
-number_of_tickets = int(input("Enter the number of tickets to allocate to presale: "))
-run_presale(event_id, section, number_of_tickets)
+run_presale(1, "103", 2)

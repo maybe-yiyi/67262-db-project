@@ -1,6 +1,6 @@
 CREATE OR REPLACE FUNCTION generate_event_tickets()
 RETURNS trigger
-LANGUAGE sql AS
+LANGUAGE plpgsql AS
 $$
 BEGIN
     INSERT INTO Ticket

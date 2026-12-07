@@ -30,6 +30,4 @@ def discover_artists(p_genre):
     pp(rows)
     show_table(rows, cols)
 
-genre = input("Enter the genre for artists you want to view: ")
-
-discover_artists(genre)
+discover_artists("Rock")
